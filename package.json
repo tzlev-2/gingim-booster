@@ -13,7 +13,7 @@
   "devDependencies": {
     "@eslint/eslintrc": "^3.2.0",
     "@eslint/js": "^9.20.0",
-    "@sveltejs/vite-plugin-svelte": "^4.0.0",
+    "@sveltejs/vite-plugin-svelte": "^7.4.0",
     "@tsconfig/svelte": "^5.0.4",
     "@types/node": "^22.13.5",
     "autoprefixer": "^10.4.20",
@@ -26,7 +26,7 @@
     "tailwindcss": "^3.4.14",
     "tslib": "^2.8.0",
     "typescript": "~5.6.2",
-    "vite": "^5.4.10"
+    "vite": "^8.4.6"
   },
   "dependencies": {
     "@fontsource/heebo": "^5.1.0",
